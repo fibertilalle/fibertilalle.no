@@ -2,7 +2,7 @@
 
 Dette er kildekoden til nettstedet [fibertilalle.no](https://fibertilalle.no) basert på den nettsidegeneratoren [Hugo](https://gohugo.io).
 
-Du trenger å installere 'hugo', 'go' og 'ssh'.
+Du trenger å installere `hugo`, `go`, `ssh` og `rsync`.
 
 Du redigerer innholdet under `content/` katalogen.
 
