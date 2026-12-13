@@ -8,3 +8,14 @@ Opplever du problemer med internett selv om alt vises som normalt her? Prøv fø
 
 ![Status for node1](/node1.svg)
 
+Statuskortet over har tre forskjellige statuser:
+
+* 🟢 **Operativ:** Alt fungerer som normalt.
+* 🟡 **Ustabil:** Internett er oppe, men det oppleves høyere responstid, pakketap eller feil mot én av DNS-serverne.
+* 🔴 **Nede:** Internettforbindelsen er brutt.
+
+> **Viktig informasjon**
+>
+> * **Kun for medlemmer:** Denne oversikten er laget av og for medlemmene i fiberlaget.
+> * **Ingen automatisk varsling til internettleverandør:** Internettleverandøren (ISP) har ikke kjennskap til denne siden og mottar ingen varsler herfra dersom det oppstår feil. Opplever du problemer med internett, må du selv ta kontakt med kundeservice hos Global Connect Privat.
+> * **Veiledende status:** Målingene er kun ment som en indikasjon på tilstanden og gir ingen garanti – man kan aldri stole 100 % på denne tjenesten alene.
