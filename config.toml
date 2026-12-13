@@ -38,3 +38,8 @@ unsafe = true
     name = "Wifi"
     url = "page/wifi/"
     weight = 30
+
+[[menu.main]]
+    name = "Driftsstatus"
+    url = "page/driftsstatus/"
+    weight = 50
