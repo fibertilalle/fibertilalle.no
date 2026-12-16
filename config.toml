@@ -19,7 +19,7 @@ DefaultContentLanguage = "nb"
   logo = "img/logo.svg"
   mainSections = ["post"]
   hideAuthor = true
-  #favicon = "img/favicon.ico"
+  favicon = "img/favicon.ico"
 
 [markup.goldmark.renderer]
 unsafe = true
